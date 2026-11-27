@@ -14,10 +14,10 @@ yt-dlp -F "URL_do_video"
 yt-dlp -f 136+140 --merge-output-format mp4 "URL_do_video"
 
 # Criar ambiente virtual
-python3 -m venv /home/querosene/whisper-env
+python3 -m venv /home/seu_usuario/whisper-env
 
 # Ativar ambiente virtual
-source /home/querosene/whisper-env/bin/activate
+source /home/sey_usuario/whisper-env/bin/activate
 
 # Instalar o Whisper para gerar a legenda
 python -m pip install openai-whisper
